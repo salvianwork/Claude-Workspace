@@ -1,14 +1,15 @@
 # Publish Samples (YouTube Shorts, Indonesian)
 
 Hand-made samples of what **Pip**, the planned publisher agent, will produce. Each folder has:
-- `cover-id.png`: the 1080×1920 cover in Indonesian;
+- `cover-id.png` / `cover-en.png`: the 1080×1920 cover in Indonesian and in English;
 - `subtitle-id.srt`: Indonesian subtitles timed to the voice. Upload it on YouTube under **Subtitles →
   Bahasa Indonesia → Upload file → With timing**.
 
 The text to paste (title, description and tags) is below.
 
 > The videos are narrated in **English**; the subtitles translate the narration into Indonesian.
-> The videos: `docs/hf/vertical-short.mp4` (sky) and `docs/hf/vertical-whatif.mp4` (Moon).
+> The videos: `docs/hf/vertical-short.mp4` (sky), `docs/hf/vertical-whatif.mp4` (Moon) and
+> `docs/hf/vertical-sound.mp4` (speed of sound: `speed-of-sound/cover-en.png` only so far).
 
 ---
 
