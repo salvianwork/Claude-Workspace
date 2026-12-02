@@ -12,7 +12,7 @@ Estimates are rough build times. They exclude usage-limit pauses and the owner's
 | 2 | **Pip**, the publisher agent, **bilingual (English + Indonesian) from day one**: titles, description, tags, cover, subtitles, upload checklist, studio desk | Planned | 4–6 h | `vertical-phase-notes.md` ("After this phase"); samples in `docs/publish-samples/` |
 | 3 | **Indonesian version**: same animation, Indonesian voice, captions and cover (voice test first) | Planned | 5–8 h | `indonesian-version-brief.md` |
 | 4 | Batch queue: several topics in one go, one render at a time | Optional | 3–5 h | Not written yet |
-| 5 | 3D special effects: short 3D moments in 2D videos, starting with a spinning globe | Planned (test first) | 3–5 h | `3d-effects-brief.md` |
+| 5 | 3D special effects with **Blender**: short 3D moments in 2D videos, starting with a spinning globe | Planned (test first) | 4–7 h | `3d-effects-brief.md` |
 | 6 | Story videos | Planned | 8–15 h | Not written yet |
 | 7 | Action / superhero videos | Planned | 8–15 h | Not written yet |
 | — | Clipping (highlights from other creators' videos, with permission) | Future, not scheduled | | `clipping-phase-brief.md` |
